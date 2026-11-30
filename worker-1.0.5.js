@@ -61,7 +61,7 @@ const CONFIG = {
   // The portal stays locked until a password is set.
   // --------------------------------------------------------------------------
   admin: {
-    enabled: true,
+    enabled: false,
     password: '',   // OR use a secret called 'ADMIN_PASSWORD'
   },
 
